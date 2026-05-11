@@ -17,6 +17,9 @@
   <meta property="og:url" content="https://spoonshuge.github.io/drivingRange/" />
   <meta property="og:image" content="https://spoonshuge.github.io/drivingRange/images/range.jpg" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
   <meta name="theme-color" content="#197A56" />
 </head>
@@ -28,6 +31,7 @@
         <a href="#" class="logo">Cascade Driving Range</a>
         <nav>
           <ul class="nav">
+            <li><a href="#hours">Hours</a></li>
             <li><a href="#pricing">Pricing</a></li>
             <li><a href="#facilities">Facilities</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -46,6 +50,37 @@
       <p> Give us a call: <a href="tel:470-225-1313" style="color: var(--white); text-decoration: underline;">470-225-1313</a></p>
     </div>
   </section>
+
+  <!-- Hours Bar -->
+  <div id="hours" class="hours-bar">
+    <div class="container">
+      <div class="hours-bar-content">
+        <div class="hours-bar-item">
+          <div class="hours-bar-icon">⏰</div>
+          <div>
+            <div class="hours-bar-label">Open Every Day</div>
+            <div class="hours-bar-value">10 AM – 8 PM</div>
+          </div>
+        </div>
+        <div class="hours-bar-divider"></div>
+        <div class="hours-bar-item">
+          <div class="hours-bar-icon">📞</div>
+          <div>
+            <div class="hours-bar-label">Call Us</div>
+            <div class="hours-bar-value"><a href="tel:470-225-1313" class="hours-bar-link">470-225-1313</a></div>
+          </div>
+        </div>
+        <div class="hours-bar-divider"></div>
+        <div class="hours-bar-item">
+          <div class="hours-bar-icon">📍</div>
+          <div>
+            <div class="hours-bar-label">Find Us</div>
+            <div class="hours-bar-value">3520 Cascade Rd, Atlanta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Facilities Gallery -->
   <section class="section">
@@ -83,38 +118,27 @@
       <div class="pricing-grid">
         <div class="price-card">
           <h3>Small Basket</h3>
-          <div class="price-main">$9 / $10</div>
-          <div class="price-sub">Cash / Credit Card</div>
+          <div class="price-main">$10</div>
           <div class="price-details">45 Balls</div>
         </div>
         <div class="price-card">
           <h3>Medium Basket</h3>
-          <div class="price-main">$11 / $12</div>
-          <div class="price-sub">Cash / Credit Card</div>
+          <div class="price-main">$12</div>
           <div class="price-details">75 Balls</div>
         </div>
-        <div class="price-card">
+        <div class="price-card featured">
+          <div class="price-badge">Best Value</div>
           <h3>Large Basket</h3>
-          <div class="price-main">$13 / $15</div>
-          <div class="price-sub">Cash / Credit Card</div>
+          <div class="price-main">$15</div>
           <div class="price-details">115 Balls</div>
         </div>
         <div class="price-card">
           <h3>Jumbo Basket</h3>
-          <div class="price-main">$18 / $20</div>
-          <div class="price-sub">Cash / Credit Card</div>
+          <div class="price-main">$20</div>
           <div class="price-details">175 Balls</div>
         </div>
       </div>
 
-      <!-- Discounts -->
-      <div class="discounts">
-        <h3>Special Discounts Available</h3>
-        <div class="discount-list">
-          <div class="discount-item">$1 off for golfers 50+</div>
-          <div class="discount-item">$2 off for Veterans</div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -155,19 +179,6 @@
         </div>
       </div>
       
-      <div style="text-align: center; margin-top: 3rem; padding: 2.5rem; background: var(--primary); color: var(--white); border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
-        <h3 style="margin: 0 0 1rem 0; font-size: 1.5rem; color: var(--white);">Hours of Operation</h3>
-        <p style="font-size: 1.3rem; margin: 0.5rem 0; font-weight: 600;">
-          Sunday-Friday: 8:00am-9:00pm<br>
-          Saturday: 7:00am-9:00pm
-        </p>
-        <p style="margin-top: 1.5rem; font-size: 1.2rem; font-weight: 600;">
-          📞 Call Us: <a href="tel:470-225-1313" style="color: var(--white); text-decoration: underline;">470-225-1313</a>
-        </p>
-        <p style="font-size: 1rem; margin-top: 1rem; opacity: 0.9;">
-          Weather and daylight can affect closing times. Call ahead on rainy days.
-        </p>
-      </div>
     </div>
   </section>
 
@@ -233,15 +244,9 @@
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "08:00",
-        "closes": "21:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Saturday"],
-        "opens": "07:00",
-        "closes": "21:00"
+        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "20:00"
       }
     ]
   }
